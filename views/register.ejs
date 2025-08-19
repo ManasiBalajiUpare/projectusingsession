@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <%- include("home.ejs") %>
+
+ <div class="reg-con"> 
+    
+<form class="form"name="frm" action="/register" method="POST">
+    <p class="title">Register </p>
+    <p class="message">Signup now and get full access to our app. </p>
+    
+        <label>
+            <input required="" placeholder=""   name="name" type="text" class="input" >
+            <span>Name</span>
+        </label>
+      
+            <label>
+        <input required="" placeholder="" name="email"   type="email" class="input">
+        <span>Email</span>
+    </label> 
+    
+    <label>
+        <input required="" placeholder="" type="conatct"name="conatct" class="input">
+        <span>Contact</span>
+    </label> 
+        
+    <label>
+        <input required="" placeholder="" type="text" name="Username" class="input">
+        <span>Username</span>
+    </label>
+    <label>
+        <input required="" placeholder="" type="password" name="Password" class="input">
+        <span>Password</span>
+    </label>
+    <button class="submit">Register</button>
+    
+    <%=msg%>
+</form>
+</div>
+</body>
+</html>
